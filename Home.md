@@ -31,9 +31,6 @@ Record → Analyze → Replay → Report
 | [[Payload Profiles]] | All 11 vulnerability profiles and their detection methods |
 | [[Analysis View]] | Inspecting captured traffic, parameters, and passive findings |
 | [[Report Generator]] | Exporting reports, severity filters, detection type filters |
-| [[Configuration]] | `default_config.json` field reference, scope, custom headers |
-| [[Architecture]] | System design, IPC protocol, database schema |
-| [[File Structure]] | Every file and folder explained |
 | [[FAQ and Troubleshooting]] | Common errors and fixes |
 | [[Changelog]] | v1.0.0 → v2.0.0 change history |
 
